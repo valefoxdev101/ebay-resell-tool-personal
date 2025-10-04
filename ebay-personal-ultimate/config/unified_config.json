@@ -1,0 +1,84 @@
+{
+  "system": {
+    "name": "Ultimate eBay Personal Tool",
+    "version": "3.0",
+    "agents": 18,
+    "platforms": [
+      "eBay",
+      "AliExpress",
+      "Amazon",
+      "Walmart"
+    ]
+  },
+  "financial": {
+    "min_roi": 0.4,
+    "target_roi": 0.55,
+    "max_roi": 0.7,
+    "daily_limit": 20.0,
+    "per_item_limit": 10.0,
+    "total_budget": 50.0,
+    "target_monthly_profit": 15000
+  },
+  "agents": {
+    "core": {
+      "strategic_director": {
+        "enabled": true,
+        "priority": "CRITICAL"
+      },
+      "market_scanner": {
+        "enabled": true,
+        "items_per_day": 3000
+      },
+      "price_analyst": {
+        "enabled": true,
+        "accuracy_target": 0.95
+      },
+      "trend_predictor": {
+        "enabled": true,
+        "lookahead_days": 30
+      },
+      "compliance_officer": {
+        "enabled": true,
+        "strict_mode": true
+      }
+    },
+    "dropship": {
+      "opportunity_scanner": {
+        "enabled": true,
+        "platforms": [
+          "AliExpress",
+          "Alibaba"
+        ]
+      },
+      "budget_manager": {
+        "enabled": true,
+        "enforcement": "strict"
+      },
+      "auto_purchaser": {
+        "enabled": true,
+        "require_confirmation": false
+      }
+    },
+    "personal": {
+      "email_automation": {
+        "enabled": true,
+        "templates": 10
+      },
+      "financial_tracker": {
+        "enabled": true,
+        "reporting_interval": "hourly"
+      },
+      "performance_optimizer": {
+        "enabled": true,
+        "learning_rate": 0.01
+      }
+    }
+  },
+  "features": {
+    "ai_nlp": true,
+    "vector_learning": true,
+    "cross_platform_arbitrage": true,
+    "auto_scaling": true,
+    "risk_management": true
+  }
+}

@@ -1,0 +1,64 @@
+"""
+Personal Configuration for AliExpress to eBay Tool
+This file contains personal credentials - NEVER commit to public repos
+"""
+
+# eBay API Credentials (Personal Account)
+EBAY_APP_ID = "YOUR_EBAY_APP_ID"  # Replace with your eBay App ID
+EBAY_CERT_ID = "YOUR_EBAY_CERT_ID"  # Replace with your eBay Cert ID
+EBAY_DEV_ID = "YOUR_EBAY_DEV_ID"  # Replace with your eBay Dev ID
+EBAY_TOKEN = "YOUR_EBAY_USER_TOKEN"  # Replace with your eBay User Token
+
+# eBay Settings
+EBAY_MARKETPLACE_ID = "EBAY_US"  # or EBAY_IT, EBAY_UK, etc.
+EBAY_CURRENCY = "USD"
+DEFAULT_PAYMENT_POLICY_ID = "YOUR_PAYMENT_POLICY_ID"
+DEFAULT_RETURN_POLICY_ID = "YOUR_RETURN_POLICY_ID"
+DEFAULT_SHIPPING_POLICY_ID = "YOUR_SHIPPING_POLICY_ID"
+
+# AliExpress Settings (for web scraping)
+ALIEXPRESS_COOKIES = {
+    # Add your AliExpress cookies here after logging in
+    # You can get these from browser developer tools
+}
+
+# Personal Business Rules
+MINIMUM_PROFIT_MARGIN = 30  # Minimum profit percentage
+MAXIMUM_ITEM_COST = 50  # Maximum cost per item in USD
+SHIPPING_BUFFER_DAYS = 5  # Add extra days to estimated shipping
+PRICE_MULTIPLIER = 2.0  # Multiply AliExpress price by this factor
+
+# Database Settings (Local SQLite)
+DATABASE_PATH = "personal_dropshipping.db"
+
+# Scraping Settings
+USE_HEADLESS = True  # Set to False to see browser during scraping
+SCRAPING_DELAY = (2, 5)  # Random delay between requests (min, max) seconds
+MAX_RETRIES = 3
+
+# Listing Preferences
+DEFAULT_CONDITION = "New"
+DEFAULT_LISTING_DURATION = "GTC"  # Good Till Cancelled
+AUTO_RELIST = True
+MAX_QUANTITY_PER_LISTING = 10
+
+# Monitoring Settings
+CHECK_INVENTORY_HOURS = 6  # Check inventory every X hours
+CHECK_ORDERS_MINUTES = 30  # Check new orders every X minutes
+EMAIL_NOTIFICATIONS = False  # Set to True to enable email alerts
+NOTIFICATION_EMAIL = "your-email@example.com"
+
+# File Paths
+LOG_FILE = "logs/dropshipping.log"
+IMAGES_FOLDER = "product_images"
+BACKUP_FOLDER = "backups"
+
+# Feature Flags
+ENABLE_AUTO_ORDERING = False  # Automatic order placement on AliExpress
+ENABLE_PRICE_TRACKING = True  # Track price changes
+ENABLE_COMPETITOR_ANALYSIS = False  # Monitor competitor prices
+ENABLE_INVENTORY_SYNC = True  # Sync inventory levels
+
+# API Rate Limits (personal use)
+EBAY_API_CALLS_PER_DAY = 5000
+ALIEXPRESS_REQUESTS_PER_HOUR = 100
